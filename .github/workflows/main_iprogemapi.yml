@@ -2,7 +2,7 @@
 # More GitHub Actions for Azure: https://github.com/Azure/actions
 # More info on Python, GitHub Actions, and Azure App Service: https://aka.ms/python-webapps-actions
 
-name: Build and deploy Python app to Azure Web App - iprogemapi
+name: Build and deploy Python app to Azure Web App - iprogemAPI
 
 on:
   push:
@@ -63,14 +63,14 @@ jobs:
       - name: Login to Azure
         uses: azure/login@v2
         with:
-          client-id: "99cee194-2bd7-4fcb-8275-713af6b7d6bc"
-          tenant-id: "67ff3d2d-085e-47de-93f9-f3abddc66e88"
-          subscription-id: "020dbc41-d0b5-48c4-a073-5f099e0e7789"
+          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_0B09F89C427C4DF4A4951168EE4042A7 }}
+          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_D12E405E4AB64FD7B7784162513F690E }}
+          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_CBDF797E4DE149C8AA714497A6DC4513 }}
 
       - name: 'Deploy to Azure Web App'
         uses: azure/webapps-deploy@v3
         id: deploy-to-webapp
         with:
-          app-name: 'iprogemapi'
+          app-name: 'iprogemAPI'
           slot-name: 'Production'
           
