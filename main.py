@@ -52,10 +52,9 @@ clasificador_modelo15 = joblib.load("mlp_clasif_30test_id15.joblib")
 
 
 predictor_modelo6 = joblib.load("demoPredictor6.joblib")
-predictor_modelo9 = joblib.load("boosting_30_id_9.joblib")
-predictor_modelo12 = joblib.load("boosting_30_id_12.joblib")
-
-predictor_modelo15 = joblib.load("demoPredictor6.joblib")
+predictor_modelo9 = joblib.load("boosting_predict_30test_id9.joblib")
+predictor_modelo12 = joblib.load("boosting_predict_30test_id12.joblib")
+predictor_modelo15 = joblib.load("boosting_predict_30test_id15.joblib")
 
 
 
