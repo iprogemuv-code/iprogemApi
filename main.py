@@ -45,16 +45,15 @@ app.add_middleware(
 )
 
 
-clasificador_modelo6 = joblib.load("forest.joblib")
-clasificador_modelo9 = joblib.load("random_forest_model_clasif_30test_id9.joblib")
-clasificador_modelo12 = joblib.load("random_forest_model_clasif_30test_id12.joblib")
-clasificador_modelo15 = joblib.load("mlp_clasif_30test_id15.joblib")
+clasificador_modelo6 = joblib.load("./modelosClasificacion/forest.joblib")
+clasificador_modelo9 = joblib.load("./modelosClasificacion/random_forest_model_clasif_30test_id9.joblib")
+clasificador_modelo12 = joblib.load("./modelosClasificacion/random_forest_model_clasif_30test_id12.joblib")
+clasificador_modelo15 = joblib.load("./modelosClasificacion/mlp_clasif_30test_id15.joblib")
 
-
-predictor_modelo6 = joblib.load("demoPredictor6.joblib")
-predictor_modelo9 = joblib.load("boosting_predict_30test_id9.joblib")
-predictor_modelo12 = joblib.load("boosting_predict_30test_id12.joblib")
-predictor_modelo15 = joblib.load("boosting_predict_30test_id15.joblib")
+predictor_modelo6 = joblib.load("./modelosPrediccion/demoPredictor6.joblib")
+predictor_modelo9 = joblib.load("./modelosPrediccion/boosting_predict_30test_id9.joblib")
+predictor_modelo12 = joblib.load("./modelosPrediccion/boosting_predict_30test_id12.joblib")
+predictor_modelo15 = joblib.load("./modelosPrediccion/boosting_predict_30test_id15.joblib")
 
 
 
